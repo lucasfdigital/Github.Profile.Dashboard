@@ -1,7 +1,7 @@
 {
   "username": "lucasfdigital",
-  "fetched_at": "2026-12-07T08:27:32.479684Z",
-  "total_last_year": 3786,
+  "fetched_at": "2026-12-08T02:13:54.283574Z",
+  "total_last_year": 3794,
   "days": [
     {
       "date": "2024-01-01",
@@ -5360,13 +5360,18 @@
     },
     {
       "date": "2026-12-07",
-      "count": 0,
-      "level": 0
+      "count": 7,
+      "level": 1
+    },
+    {
+      "date": "2026-12-08",
+      "count": 1,
+      "level": 1
     }
   ],
   "stats": {
-    "current_streak": 63,
-    "longest_streak": 63,
+    "current_streak": 65,
+    "longest_streak": 65,
     "best_day": "2026-09-08",
     "best_day_count": 91,
     "monthly_totals": {
@@ -5405,12 +5410,12 @@
       "2026-09": 1006,
       "2026-10": 635,
       "2026-11": 136,
-      "2026-12": 52
+      "2026-12": 60
     },
     "yearly_totals": {
       "2024": 47,
       "2025": 146,
-      "2026": 3786
+      "2026": 3794
     }
   }
 }
