@@ -1,8 +1,8 @@
 <div align="center">
 
 <picture>
-<source media="(prefers-color-scheme: dark)" srcset="./profile-top.svg?v=20261227-1525">
-<img src="./profile-top-light.svg?v=20261227-1525" width="860" />
+<source media="(prefers-color-scheme: dark)" srcset="./profile-top.svg?v=20261227-2043">
+<img src="./profile-top-light.svg?v=20261227-2043" width="860" />
 </picture>
 
 </div>
